@@ -1,0 +1,20 @@
+{
+  "devDependencies": {
+    "tailwindcss": "^4.1.16"
+  },
+  "name": "lazatto",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+  "dev": "npx tailwindcss -i ./src/input.css -o ./public/css/style.css --watch",
+  "build": "npx tailwindcss -i ./src/input.css -o ./public/css/style.css --minify"
+},
+
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.16"
+  }
+}
